@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>냥코대전쟁 티어와 조합</title>
+<meta name="claude:search" content="냥코대전쟁(The Battle Cats) 캐릭터 티어표와 냥콤보 검색 사이트. 울트라 슈퍼 레어·레전드 레어를 한국·일본 기준으로 비교하고, 속성·시리즈·이름으로 거르고, 캐릭터를 누르면 능력과 들어가는 콤보를 보고 내 스크린샷을 넣을 수 있다. 칸마다 새로 그린 캐릭터 그림이 있다. 캐릭터 번호(코드)를 이름으로 찾고 복사하는 코드표가 있다. 냥콤보 목록, 덱 짜는 틀, 채용률 순위, 리세마라 추천도 있다. 하늘색 전장에 고양이가 행진하는 밝은 화면.">
+<meta name="description" content="냥코대전쟁 캐릭터 티어표, 냥콤보 263개, 캐릭터 코드 778종을 한 번에 찾아보는 비공식 팬 사이트.">
+<meta property="og:title" content="냥코대전쟁 티어와 조합">
+<meta property="og:description" content="냥코대전쟁 캐릭터 티어표, 냥콤보 263개, 캐릭터 코드 778종을 한 번에 찾아보는 비공식 팬 사이트.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#16191d);--ink:light-dark(#15171a,#f2f3f4);--sub:light-dark(#565c64,#a9b0b8);--line:light-dark(#d9dde1,#343a41);--soft:light-dark(#f3f5f7,#21262c);
+--sky:light-dark(#79cdf3,#1d4f73);--far:light-dark(#a9e0f8,#2a6189);--ground:light-dark(#f7cf4d,#a67c1b);--hit:light-dark(#d3221d,#ff7a70);
+--r1:6px;--r2:12px;--f1:13px;--f2:15px;--f3:17px;--f4:22px;--f5:32px;--f6:44px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--f2)/1.55 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip;font-variant-numeric:tabular-nums}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+h1,h2,h3,.L{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(var(--f5),6vw,var(--f6))}h2{font-size:var(--f4);margin:0 0 4px}h3{font-size:var(--f3)}
+p{margin:0;max-width:90ch}.sub{color:var(--sub)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hit);outline-offset:2px}
+header{background:var(--sky);position:relative;overflow:hidden;color:light-dark(#0c2230,#f4fbff)}
+header .w{padding-top:28px;position:relative;z-index:1}
+header p{margin-top:8px;font-size:var(--f3)}
+header svg{display:block;width:100%;height:clamp(120px,17vw,210px);margin-top:4px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}
+nav .w{display:flex;gap:4px}
+nav a{flex:0 1 auto;padding:12px 16px;min-height:48px;color:var(--sub);text-decoration:none;font:var(--f3)/24px Jua,sans-serif;border-bottom:4px solid transparent;margin-bottom:-2px}
+nav a[aria-current]{color:var(--ink);border-color:var(--hit)}
+section{padding-block:24px 56px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+input[type=search],select{min-height:44px;border:1.5px solid var(--line);border-radius:var(--r1);background:var(--bg);padding:0 12px;font-size:16px}
+input[type=search]{flex:1 1 220px}select{flex:0 1 auto;max-width:100%}
+.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:var(--r1);overflow:hidden;max-width:100%}
+.seg button{border:0;background:none;min-height:41px;padding:0 14px}.seg button+button{border-left:1.5px solid var(--ink)}
+.seg [aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
+.ch{border:1.5px solid var(--line);background:none;border-radius:999px;min-height:44px;padding:0 14px;display:inline-flex;align-items:center;gap:6px}
+.ch[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.t{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:var(--r1);font-size:var(--f1);line-height:1;font-weight:700;background:var(--c);color:var(--k,#fff)}
+.t.q{outline:1.5px dashed var(--ink);outline-offset:1px}
+.note{margin-top:12px}
+.row{display:grid;grid-template-columns:76px 1fr;border-top:2px solid var(--ink)}
+#board .row:last-child{border-bottom:2px solid var(--ink)}
+.L{display:grid;place-content:center;text-align:center;background:var(--c);color:#15171a;font-size:var(--f5)}
+.L small{font:var(--f1)/1.3 "Noto Sans KR",sans-serif}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr))}
+.u{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:none;text-align:left;padding:10px 12px;display:flex;flex-direction:column;gap:6px;min-height:76px}
+.u:hover,.co:hover{background:var(--soft)}
+.u b{line-height:1.3}.u .m{display:flex;flex-wrap:wrap;gap:4px;align-items:center;font-size:var(--f1);color:var(--sub);margin-top:auto}
+.up{color:var(--hit);font-weight:700;margin-left:auto;white-space:nowrap}
+.pic{display:block;width:52px;height:52px;border-radius:var(--r1);flex:none;object-fit:cover}
+.pic.s{width:28px;height:28px}.pic.l{width:96px;height:96px}
+.u .h{display:flex;gap:10px;align-items:center}
+.no{display:block;color:var(--sub);font-size:var(--f1);font-weight:400;line-height:1.3}
+#kb{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));column-gap:32px;margin-top:12px}
+.k{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.k .pic{width:40px;height:40px}.k .cp{width:104px;padding:0}
+.cp{border:1.5px solid var(--ink);background:none;border-radius:var(--r1);min-height:44px;min-width:92px;padding:0 12px;white-space:nowrap}.cp b{font:var(--f4)/1 Jua,sans-serif;margin-right:6px}
+.own b::after{content:" ✓";color:var(--hit)}
+.empty{padding:32px 16px;text-align:center;color:var(--sub);border-block:1px solid var(--line);margin-top:16px}
+.btn{border:1.5px solid var(--ink);background:none;border-radius:var(--r1);min-height:44px;padding:0 16px;font-weight:700}
+.co{display:grid;grid-template-columns:minmax(150px,1fr) minmax(170px,1fr) minmax(0,2.4fr);gap:6px 16px;padding:12px 4px;border-bottom:1px solid var(--line);align-items:center}
+.co .m{display:flex;flex-wrap:wrap;gap:6px}
+.p{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:var(--r1);padding:3px 8px 3px 3px;background:var(--bg);font-size:var(--f1);line-height:1.5}
+button.p{border-color:var(--ink);font-weight:700;min-height:32px}
+.sz{display:inline-block;border-radius:var(--r1);padding:0 7px;font-weight:700;background:var(--c);color:#15171a;margin-left:6px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:40px 48px;margin-top:32px}
+.deck{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:14px 0;background:var(--ground);padding:10px;border-radius:var(--r2)}
+.deck div{background:var(--bg);border:2px solid var(--ink);border-radius:var(--r1);padding:8px 6px;min-height:76px;font-size:var(--f1);line-height:1.35;text-align:center;display:grid;place-content:center}
+.deck .pic{margin:0 auto 4px;width:40px;height:40px}.deck b{display:block;color:var(--hit)}
+.bars{list-style:none;margin:12px 0 0;padding:0}
+.bars li{display:grid;grid-template-columns:20px 28px minmax(0,1.2fr) minmax(0,1.2fr) 52px;gap:8px;align-items:center;padding:5px 0}
+.bars i{display:block;height:14px;background:var(--ground);border-radius:0 var(--r1) var(--r1) 0}
+.bars span:last-child{text-align:right}
+.ls{list-style:none;padding:0;margin:12px 0 0}.ls li{padding:10px 0;border-bottom:1px solid var(--line)}
+.ls .hd,.ls li.hd{display:flex;gap:8px;justify-content:space-between;align-items:baseline}
+.lk{border:0;background:none;padding:0;font-weight:700;text-decoration:underline;text-underline-offset:3px;text-align:left}
+dialog{border:2px solid var(--ink);border-radius:var(--r2);background:var(--bg);color:var(--ink);padding:0;width:min(620px,calc(100vw - 24px));max-height:88vh;overflow:auto}
+dialog::backdrop{background:#000a}
+#d{padding:20px}
+.crop{margin:0 0 16px;padding:12px;background:var(--soft);border-radius:var(--r1)}
+.crop canvas{display:block;width:min(240px,100%);aspect-ratio:1;border-radius:var(--r1);background:#15171a;touch-action:none;cursor:grab;margin:10px 0}
+.crop input{width:min(240px,100%);accent-color:var(--hit);height:44px;display:block}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.acts a{display:inline-flex;align-items:center;color:inherit;text-decoration:none}
+#d .top{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
+.vs div{background:var(--soft);border-radius:var(--r1);padding:10px 12px}.vs strong{display:block;font:var(--f5)/1.2 Jua,sans-serif}
+dl{display:grid;grid-template-columns:84px 1fr;gap:8px 12px;margin:0}dt{color:var(--sub)}dd{margin:0}
+footer{background:var(--ground);color:light-dark(#241a00,#fff8e4);padding-block:32px}
+footer a{color:inherit}footer li{margin:4px 0}footer ul{padding-left:18px;margin:10px 0}
+@media(max-width:640px){.row{grid-template-columns:44px 1fr}.L{font-size:var(--f4)}.L small{display:none}.g{grid-template-columns:1fr 1fr}.u{padding:9px 8px}.u .h{gap:8px}.u .pic{width:40px;height:40px}#d .pic.l{width:76px;height:76px}.co{grid-template-columns:1fr 1fr}.co .m{grid-column:1/-1}nav a{padding-inline:12px}.scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:3px 16px}.scroll>*{flex:none}.seg button{padding:0 11px}dl{grid-template-columns:72px 1fr}}
+@media(prefers-reduced-motion:no-preference){.cat{animation:b .9s ease-in-out infinite alternate}.cat:nth-of-type(2n){animation-delay:-.45s}@keyframes b{to{transform:translateY(-5px)}}}
+</style>
+</head>
+<body>
+<header>
+<div class="w"><h1>냥코대전쟁 티어와 조합</h1><p id="lead">한국·일본 유저 평가를 나란히 놓고, 냥콤보까지 한 번에 찾아보세요.</p></div>
+<svg id="art" viewBox="0 0 1200 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+</header>
+<nav aria-label="메뉴"><div class="w"><a href="#tier">티어표</a><a href="#combo">냥콤보</a><a href="#deck">덱 짜기</a><a href="#code">코드</a></div></nav>
+<main class="w">
+<section id="s-tier">
+<h2>캐릭터 티어표</h2>
+<div class="bar scroll" id="rar"></div>
+<div class="bar"><input type="search" id="q" placeholder="이름·별명·코드 검색 (예: 헬옹마, 044)" aria-label="캐릭터 검색"><select id="ser" aria-label="시리즈"></select></div>
+<div class="bar scroll" id="tr" role="group" aria-label="상대할 적 속성"></div>
+<div class="bar"><span class="seg" id="src"></span><span class="seg" id="grow"></span><button class="ch" id="mine">✓ 내 캐릭터만</button></div>
+<p class="sub note" id="note"></p>
+<div id="board" style="margin-top:16px"></div>
+</section>
+<section id="s-combo" hidden>
+<h2>냥콤보 찾기</h2>
+<p class="sub">편성 1페이지(위 5칸)에 함께 넣으면 발동해요. 적힌 진화 단계보다 더 진화한 캐릭터를 넣어도 됩니다.</p>
+<div class="bar"><input type="search" id="cq" placeholder="콤보 이름·캐릭터 검색" aria-label="콤보 검색"><select id="ce" aria-label="효과"></select></div>
+<div class="bar scroll"><select id="cl" aria-label="효과 크기"></select><select id="cn" aria-label="차지하는 칸"></select><button class="ch" id="cu">울슈레 없이 가능</button><button class="ch" id="cm">내 울슈레로 가능</button></div>
+<p class="sub note" id="cc" aria-live="polite"></p>
+<div id="cb"></div>
+</section>
+<section id="s-deck" hidden>
+<h2>덱은 이렇게 짜면 돼요</h2>
+<p class="sub">고기방패 → 메탈 대책 → 딜러·방해 순으로 채우고, 남는 칸에 냥콤보를 넣는 방식이 기본입니다.</p>
+<div class="two">
+<div><h3>대형 주력형</h3><p class="sub">강한 대형 캐릭터로 미는 덱. 자유 칸이 많아 처음 짜기 쉬워요.</p><div class="deck" id="k1"></div></div>
+<div><h3>양산 주력형</h3><p class="sub">3칸으로 콤보 2개(연구력 중 + 체력 소)를 켜고 싼 캐릭터를 계속 뽑는 덱.</p><div class="deck" id="k2"></div></div>
+<div><h3>실제 덱에 가장 많이 들어간 캐릭터</h3><p class="sub">Game8 이용자가 올린 범용 덱 2,591개 기준 (2026.3.9~10.30)</p><ol class="bars" id="use"></ol></div>
+<div><h3>범용 덱에서 많이 쓰는 냥콤보</h3><p class="sub">같은 2,591개 덱 기준 채용률</p><ul class="ls" id="pop"></ul>
+<h3 style="margin-top:36px">리세마라라면 이 캐릭터</h3><p class="sub">Game8 리세마라 순위 (2026.12.25)</p><ul class="ls" id="rs"></ul></div>
+<div style="grid-column:1/-1"><h3>한국과 일본 평가가 크게 갈리는 캐릭터</h3><p class="sub">일본 쪽은 본능·초본능을 모두 연 상태로 매기고 버전도 더 최신이라 차이가 나요. 뽑기 전에 둘 다 확인하세요.</p><div class="two" style="margin-top:12px"><div><b>한국이 더 높게 보는 캐릭터</b><ul class="ls" id="gk"></ul></div><div><b>일본이 더 높게 보는 캐릭터</b><ul class="ls" id="gj"></ul></div></div></div>
+</div>
+</section>
+<section id="s-code" hidden>
+<h2>캐릭터 코드표</h2>
+<p class="sub">게임 데이터에서 캐릭터마다 붙은 고유 번호예요. 진화해도 코드는 같아요. 게임에 입력해서 보상을 받는 쿠폰 코드는 아니에요.</p>
+<div class="bar"><input type="search" id="kq" placeholder="이름이나 코드 검색 (예: 카이, 106)" aria-label="코드 검색"><select id="kr" aria-label="등급"></select></div>
+<p class="sub note" id="kc" aria-live="polite"></p>
+<div id="kb"></div><div id="ke"></div>
+</section>
+</main>
+<footer><div class="w"><h2>자료 출처</h2><ul>
+<li>한국 티어: <a href="https://gall.dcinside.com/mgallery/board/view/?id=yavetwarch&amp;no=1185591">디시 냥코 갤러리 「울슐랭 가이드」</a> 15.6 버전 (2026.9.24). 등급은 시리즈 안에서의 순위가 우선이라, 다른 시리즈끼리는 대략 비교만 하세요.</li>
+<li>일본 티어·채용률·리세마라: <a href="https://game8.jp/battlecats/207051">Game8 최강 캐릭터 랭킹</a> 16.1 버전 (2026.12.25)</li>
+<li>냥콤보·속성·능력·캐릭터 코드: 한국판 16.0.0 게임 데이터 (<a href="https://git.battlecatsmodding.org/fieryhenry/BCData">BCData</a>)</li></ul>
+<p>캐릭터 그림은 이름과 능력을 보고 새로 그린 것으로, 게임 원화가 아닙니다. 팬이 만든 비공식 정리입니다. 냥코대전쟁의 권리는 PONOS에 있습니다.</p></div></footer>
+<dialog id="dlg" aria-label="캐릭터 정보"><div id="d"></div></dialog>
+<script src="art.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const TR=[['빨간','빨','#d92f2a'],['떠있는','떠','#2b8a3e'],['검은','검','#2f3338'],['메탈','메','#6f7a86'],['천사','천','#f2c230','#15171a'],['에일리언','에','#1f78c8'],['좀비','좀','#7b3fa8'],['고대종','고','#0d7f78'],['악마','악','#8f1f3f'],['무속성','무','#fff','#15171a']];
+const TC={SSS:'#ff8d8d',SS:'#ff8d8d','S+':'#ffb56b',S:'#ffb56b','A+':'#ffe169',A:'#ffe169','A-':'#ffe169','B+':'#b9e36f',B:'#b9e36f',C:'#86cdfb',D:'#c5cad1'};
+const KD={SS:'대체 불가',S:'매우 좋음',A:'자주 쓰임',B:'종종 쓰임',C:'제한적',D:'거의 안 씀'};
+const KO=['SS','S','A','B','C','D'],JO=['SSS','SS','S+','S','A+','A','A-','B+','B','C','D'];
+const JV={SSS:6,SS:5.5,'S+':5,S:4.5,'A+':4,A:3.5,'A-':3,'B+':2.5,B:2,C:1,D:0};
+const EF=['캐릭터 공격력','캐릭터 체력','캐릭터 이동 속도','냥코 대포 초기 게이지','일 고양이 초기 레벨','초기 소지금','냥코 대포 공격력','냥코 대포 충전 속도','일 고양이 일 효율','일 고양이 지갑','성 내구력','연구력(재생산 속도)','회계력(획득 돈)','공부력(경험치)','「엄청 강하다」 효과','「초 데미지」 효과','「맷집이 좋다」 효과','「날려버린다」 효과','「느리게 한다」 효과','「움직임을 멈춘다」 효과','「공격력 다운」 효과','「공격력 업」 효과','「마녀 킬러」 효과','「사도 킬러」 효과','크리티컬 확률','괴인 특효','파동 데미지 무효','생산 코스트 할인','열파 데미지 무효'];
+const EV={0:[10,15,20,30],1:[10,20,30,50],2:[10,15,20,30],4:[1,2,3,4],5:[300,500,1000,2000],24:[1,2,3,4]};for(let k=14;k<21;k++)EV[k]=[10,20,30,50];EV[21]=[20,30,50,100];
+const SZ=['소','중','대','궁극'],SC=['#c5cad1','#86cdfb','#ffb56b','#ff8d8d'];
+const RR=[['45','울슈레·레전드'],['3','슈퍼 레어'],['2','레어'],['1','EX']];
+const S={v:'tier',r:'45',q:'',ser:'',tr:[],src:'kr',g:1,mine:0,cq:'',ce:'',cl:'',cn:'',cu:0,cm:0,n:60,kq:'',kr:''};
+let U=[],C=[],N=[],M={},own=new Set;
+try{own=new Set(JSON.parse(localStorage.getItem('nyanko-own')||'[]'))}catch{}
+const ev=c=>{const v=EV[c.e]?.[c.l];return v==null?'':c.e==4?` +${v}레벨`:c.e==5?` +${v}원`:c.e==24?` +${v}%p`:` +${v}%`};
+const chip=(n,q)=>{const t=TR.find(x=>x[0]==n);return `<span class="t${q?' q':''}" style="--c:${t[2]};--k:${t[3]||'#fff'}" title="${n} 적${q?' (본능으로 추가)':''}">${t[1]}</span>`};
+const traits=u=>u.all?'<span>전 속성</span>':u.t.map(x=>chip(x)).join('')+u.tt.map(x=>chip(x,1)).join('')||(u.r>3?'<span>속성 무관</span>':'');
+const nm=s=>s.toLowerCase().replace(/[\s・·.]/g,'');
+const RN={0:'기본',1:'EX',2:'레어',3:'슈퍼 레어',4:'울트라 슈퍼 레어',5:'레전드 레어'},no=i=>String(i).padStart(3,0);
+const hit=(u,q)=>!q||/^\d+$/.test(q)&&u.i==+q||nm([u.n,...u.f,u.nk].join('|')).includes(q);
+const PK='nyanko-pic-',pics={};
+try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith(PK)){const v=localStorage.getItem(k);if(/^data:image\/(jpeg|png|webp);base64,[\w+/=]+$/.test(v))pics[k.slice(PK.length)]=v}}}catch{}
+const im=(i,c='')=>pics[i]?`<img class="pic ${c}" src="${pics[i]}" alt="">`:M[i]?pic(M[i],c):'';
+const seg=(id,a,cur,fn)=>{$(id).innerHTML=a.map(([v,t])=>`<button data-v="${v}" aria-pressed="${v==cur}">${t}</button>`).join('');$(id).onclick=e=>{const b=e.target.closest('button');if(b){fn(b.dataset.v);draw()}}};
+const opt=(a,c)=>a.map(([v,t])=>`<option value="${v}"${v===c?' selected':''}>${E(t)}</option>`).join('');
+
+function tier(){
+ const ub=S.r=='45',kr=ub&&S.src=='kr';
+ $('rar').innerHTML=RR.map(([v,t])=>`<button class="ch" data-v="${v}" aria-pressed="${v==S.r}">${t}</button>`).join('');
+ seg('src',[['kr','한국 평가'],['jp','일본 평가']],S.src,v=>S.src=v);seg('grow',[[1,'4진·초본능까지'],[0,'키우기 전']],S.g,v=>S.g=+v);
+ $('src').hidden=!ub;$('grow').hidden=!kr;$('ser').hidden=!ub;$('mine').setAttribute('aria-pressed',!!S.mine);
+ $('tr').innerHTML=TR.map(t=>`<button class="ch" data-v="${t[0]}" aria-pressed="${S.tr.includes(t[0])}">${chip(t[0])}${t[0]}</button>`).join('');
+ $('note').textContent=!ub?'이 등급은 한국 자료가 없어 일본 Game8 순위로 보여줘요.':kr?'칸 안에서는 순서가 없어요. ‘C→S’는 4단 진화나 초본능을 열면 오르는 캐릭터입니다. 그림 오른쪽 아래는 대표 능력이에요.':'본능·초본능을 모두 연 상태의 순위. 콜라보·계절 한정 캐릭터도 들어 있어요. 그림 오른쪽 아래는 대표 능력이에요.';
+ const q=nm(S.q),L=U.filter(u=>(ub?u.r>3:u.r==S.r)&&(kr?u.k:u.j)&&(!ub||!S.ser||u.s==S.ser)&&hit(u,q)&&S.tr.every(t=>u.t.includes(t)||u.tt.includes(t))&&(!S.mine||own.has(u.i)));
+ const T=u=>kr?u.k[S.g]:u.j;
+ L.sort((a,b)=>(JV[b.j]??-1)-(JV[a.j]??-1)||a.i-b.i);
+ if(!L.length){const other=kr&&U.some(u=>u.r>3&&u.j&&(!S.ser||u.s==S.ser)&&hit(u,q)&&S.tr.every(t=>u.t.includes(t)||u.tt.includes(t))&&(!S.mine||own.has(u.i)));
+  $('board').innerHTML=`<div class="empty">${other?'한국 자료에는 없는 캐릭터예요. 울슐랭 가이드는 콜라보·계절 한정·최신 캐릭터를 다루지 않아요.<br><br><button class="btn" data-a="jp">일본 평가로 보기</button>':S.mine&&!own.size?'아직 체크한 캐릭터가 없어요. 캐릭터를 눌러 ‘보유 중’을 켜 보세요.<br><br><button class="btn" data-a="rs">전체 보기</button>':/^\d+$/.test(q)?'이 등급에는 그 코드의 캐릭터가 없어요.<br><br><button class="btn" data-a="kd">코드표에서 찾기</button>':'조건에 맞는 캐릭터가 없어요.<br><br><button class="btn" data-a="rs">조건 지우기</button>'}</div>`;return}
+ $('board').innerHTML=(kr?KO:JO).map(t=>{const x=L.filter(u=>T(u)==t);return x.length?`<div class="row"><div class="L" style="--c:${TC[t]}"><span>${t}</span>${kr?`<small>${KD[t]}</small>`:''}</div><div class="g">${x.map(u=>`<button class="u${own.has(u.i)?' own':''}" data-i="${u.i}"><span class="h">${im(u.i)}<span><span class="no">${no(u.i)}</span><b>${E(u.n)}</b></span></span><span class="m">${traits(u)}${u.r==5?'<span>레전드</span>':''}${kr&&u.k[0]!=u.k[1]?`<span class="up">${u.k[0]}→${u.k[1]}</span>`:''}</span></button>`).join('')}</div></div>`:''}).join('');
+}
+const crow=c=>`<div class="co"><b>${E(c.n)}</b><span>${EF[c.e]}${c.l<4?`<span class="sz" style="--c:${SC[c.l]}">${SZ[c.l]}</span>`:''}<br><span class="sub">${[ev(c).trim(),c.rg?'냥코 레인저 전용':'',c.ur?`유저 랭크 ${c.ur}부터`:''].filter(Boolean).join(' · ')}</span></span><span class="m">${c.m.map(([i,n])=>M[i]?.j||M[i]?.k?`<button class="p" data-i="${i}">${im(i,'s')}${E(n)}</button>`:`<span class="p">${im(i,'s')||'<i></i>'}${E(n)}</span>`).join('')}</span></div>`;
+function combo(){
+ $('cu').setAttribute('aria-pressed',!!S.cu);$('cm').setAttribute('aria-pressed',!!S.cm);
+ const q=nm(S.cq),ub=i=>M[i]?.r>3;
+ const L=C.filter(c=>(S.ce===''||c.e==S.ce)&&(S.cl===''||c.l==S.cl)&&(S.cn===''||(S.cn=='4'?c.m.length>3:c.m.length==S.cn))&&(!S.cu||!c.m.some(m=>ub(m[0])))&&(!S.cm||c.m.every(m=>!ub(m[0])||own.has(m[0])))&&(!q||nm(c.n).includes(q)||c.m.some(m=>nm(m[1]).includes(q)||M[m[0]]&&hit(M[m[0]],q))));
+ L.sort((a,b)=>a.rg-b.rg||(S.ce===''?0:b.l-a.l)||a.m.length-b.m.length||b.l-a.l);
+ $('cc').textContent=`${L.length}개 · `+(S.ce!==''?'효과가 큰 순서, 같으면 적은 칸 먼저':'적은 칸을 쓰는 순서');
+ $('cb').innerHTML=L.length?L.slice(0,S.n).map(crow).join('')+(L.length>S.n?`<p style="padding-top:16px"><button class="btn" data-a="more">${L.length-S.n}개 더 보기</button></p>`:''):`<div class="empty">조건에 맞는 콤보가 없어요.<br><br><button class="btn" data-a="cr">조건 지우기</button></div>`;
+}
+const lk=(i,t)=>`<button class="lk" data-i="${i}">${E(t||M[i].n)}</button>`;
+function deck(){
+ const D={'고양이 강시':37,'대광란의 고무':92,'고양이 캉캉':32,'쥬라 사우루스':46,'이자나기':731,'루나샤':787,'다크 포노아':705,'헬옹마':44,'비그라':431,'고양이 주먹밥':21,'카이':106,'라면의 길':148,'울트라 냥돌이':137,'엠마':559};
+ const K=a=>a.map(([r,n])=>`<div>${D[n]?im(D[n]):''}<b>${r}</b>${n}</div>`).join('');
+ $('k1').innerHTML=K([['방패','고양이 강시'],['방패','대광란의 고무'],['돈벌이','고양이 캉캉'],['메탈 대책','쥬라 사우루스'],['딜러','이자나기'],['방해','루나샤'],['방해','다크 포노아'],['딜러','헬옹마'],['자유','특수 능력 대책'],['자유','좋아하는 캐릭터']]);
+ $('k2').innerHTML=K([['콤보','비그라'],['콤보·방패','고양이 주먹밥'],['콤보·방패','카이'],['방패','라면의 길'],['양산 딜러','울트라 냥돌이'],['메탈 대책','카메라맨'],['딜러','헬옹마'],['방해','엠마'],['딜러','이자나기'],['자유','속성 대책']]);
+ const P=[[37,'고양이 강시',56.6],[44,'도깨비 야옹마',52.6],[32,'고양이 캉캉',49.8],[92,'대광란의 고무 고양이',49.4],[731,'이자나기',47],[137,'울트라 석공 냥돌이',42.4],[779,'루나(백루나)',32],[21,'고양이 주먹밥',31.5],[705,'흑포노',30.6],[25,'각성의 고양이 무트',28],[148,'고양이 라면의 길',27.4],[431,'망자탐정 비그라',26.1],[658,'배달 고양이',24.4],[106,'카이',23.4],[859,'흑루노',20.2]];
+ $('use').innerHTML=P.map(([i,n,v],k)=>`<li><span class="sub">${k+1}</span>${im(i,'s')}${lk(i,n)}<i style="width:${v/56.6*100}%"></i><span>${v}%</span></li>`).join('');
+ const F=[['바람을 의심',28.2],['돼지고기 덮밥',19.3],['우습게 보지 말라냥!',5.4],['고양이 도련님',4.9],['도련님 도련님',4.7]];
+ $('pop').innerHTML=F.map(([n,p])=>{const c=C.find(x=>x.n==n);return `<li><span class="hd"><b>${E(n)}</b><span>${p}%</span></span>${EF[c.e]} ${SZ[c.l]}${ev(c)?` (${ev(c).trim()})`:''}<br><span class="sub">${c.m.map(m=>E(m[1])).join(' + ')}</span></li>`}).join('');
+ const by=n=>U.find(u=>u.n==n)?.i,R=[['뽑으면 바로 시작',['운명의 아이 포노','꼬마선녀 루나','비명의 왕 포노아']],['시작해도 충분',['꼬마기사 루노','고월의 기사 루노스']],['아쉽지 않음',['화근의 마녀 캐슬리']],['타협선',['요수 가오','무녀공주 미타마','흑수 가오우']]];
+ $('rs').innerHTML=R.map(([t,a])=>`<li><span class="sub">${t}</span><br>${a.map(n=>lk(by(n))).join(', ')}</li>`).join('');
+ const X=U.filter(u=>u.k&&u.j),rk=(f,o)=>{let s=0;return Object.fromEntries(o.map(t=>{const n=X.filter(u=>f(u)==t).length,v=s+n/2;s+=n;return [t,v/X.length]}))},ka=rk(u=>u.k[1],KO),ja=rk(u=>u.j,JO);
+ const G=X.map(u=>[u,ja[u.j]-ka[u.k[1]]]).sort((a,b)=>b[1]-a[1]),gl=a=>a.map(([u])=>`<li class="hd">${lk(u.i)}<span>한국 <b>${u.k[1]}</b> · 일본 <b>${u.j}</b></span></li>`).join('');
+ $('gk').innerHTML=gl(G.slice(0,6));$('gj').innerHTML=gl(G.slice(-6).reverse());
+}
+function code(){
+ const q=nm(S.kq),L=N.filter(([i,r,n])=>(S.kr===''||r==S.kr)&&hit({i,n:n[0],f:n,nk:M[i].nk},q));
+ if(/^\d+$/.test(q))L.sort((a,b)=>(b[0]==+q)-(a[0]==+q));
+ $('kc').textContent=`${L.length}종 · 코드를 누르면 복사돼요`;
+ $('kb').innerHTML=L.slice(0,S.n).map(([i,r,n])=>`<div class="k">${im(i)}<div>${M[i].j||M[i].k?lk(i,n[0]):`<b>${E(n[0])}</b>`}<span class="no">${[RN[r],...n.slice(1)].map(E).join(' · ')}</span></div><button class="cp" data-a="cp" data-o="${i}" aria-label="${E(n[0])} 코드 ${no(i)} 복사"><b>${no(i)}</b><span>복사</span></button></div>`).join('');
+ $('ke').innerHTML=!L.length?'<div class="empty">그런 캐릭터가 없어요. 한국판 이름이 없는 캐릭터는 빠져 있어요.<br><br><button class="btn" data-a="kx">조건 지우기</button></div>':L.length>S.n?`<p style="padding-top:16px"><button class="btn" data-a="more">${L.length-S.n}개 더 보기</button></p>`:'';
+}
+async function copy(b){
+ const t=no(b.dataset.o),s=b.querySelector('span');let ok=1;
+ try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';b.after(a);a.select();try{ok=document.execCommand('copy')}catch{ok=0}a.remove();b.focus()}
+ s.textContent=ok?'복사됨':'복사 안 됨';clearTimeout(b.t);b.t=setTimeout(()=>s.textContent='복사',1500);
+}
+function open_(i){
+ const u=M[i];if(!u)return;const cs=C.filter(c=>c.m.some(m=>m[0]==i));
+ const k=u.k?(u.k[0]!=u.k[1]?`${u.k[0]} → ${u.k[1]}`:u.k[1]):'–';
+ $('d').innerHTML=`<div class="top">${im(i,'l')}<div style="flex:1"><h2>${E(u.n)}</h2><p class="sub">${[u.nk&&u.nk!=u.n?'별명 '+u.nk:'',u.s,RN[u.r]].filter(Boolean).map(E).join(' · ')}</p></div><button class="btn" data-a="x" style="flex:none;white-space:nowrap">닫기</button></div>
+<div class="acts" style="margin-top:16px"><button class="cp" data-a="cp" data-o="${i}" aria-label="코드 ${no(i)} 복사">코드 <b>${no(i)}</b><span>복사</span></button><a class="ch" href="https://battlecats-db.com/unit/${String(i).padStart(4,0)}.html" target="_blank" rel="noopener">실제 모습 보기 ↗</a><label class="ch" style="cursor:pointer" for="pf">내 스크린샷 넣기</label><input type="file" id="pf" accept="image/*" data-o="${i}" style="position:absolute;opacity:0;width:1px;height:1px">${pics[i]?`<button class="ch" data-a="pd" data-o="${i}">내 사진 지우기</button>`:''}</div><div class="crop" id="crop" hidden></div>
+<p class="sub" id="pm" role="status">${pics[i]?'내가 넣은 사진이에요. 이 기기에만 저장돼요.':'위 그림은 직접 그린 거라 게임 모습과 달라요.'}</p>
+<div class="vs"><div>한국 평가<strong>${k}</strong><span class="sub">${u.k?(u.b?'두 등급 경계에 걸친 평가':u.k[0]!=u.k[1]?'4진·초본능을 열면 상승':KD[u.k[1]]):'평가 없음'}</span></div><div>일본 평가<strong>${u.j||'–'}</strong><span class="sub">${u.j?'본능까지 연 기준':'평가 없음'}</span></div></div>
+<dl><dt>대상 속성</dt><dd>${u.all?'전 속성':u.t.map(x=>x+' 적').join(', ')||'속성 무관'}${u.tt.length?` <span class="sub">(본능: ${u.tt.map(x=>x+' 적').join(', ')})</span>`:''}</dd>
+<dt>능력</dt><dd>${u.ab.map(E).join(', ')||'특수 능력 없음'}</dd>${u.tb.length?`<dt>본능 추가</dt><dd>${u.tb.map(E).join(', ')}</dd>`:''}
+${u.rg?`<dt>기본 정보</dt><dd>사거리 ${u.rg} · ${u.ar?'범위':'단일'} 공격 · 생산 ${u.c.toLocaleString()}원</dd>`:''}
+${u.f.length?`<dt>진화</dt><dd>${[u.n,...u.f].map(E).join(' → ')}</dd>`:''}</dl>
+<p style="margin:16px 0"><button class="ch" data-a="own" data-o="${i}" aria-pressed="${own.has(i)}">${own.has(i)?'✓ 보유 중':'보유 중으로 표시'}</button></p>
+<h3>들어가는 냥콤보 ${cs.length}개</h3>${cs.map(c=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)"><b>${E(c.n)}</b> · ${EF[c.e]}${c.l<4?' '+SZ[c.l]:''}${ev(c)}<br><span class="sub">${c.m.map(m=>E(m[1])).join(' + ')}</span></div>`).join('')||'<p class="sub">없음</p>'}`;
+ if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0;
+}
+let cr=null;
+function crop(i,f){
+ if(!f||!f.type.startsWith('image/'))return $('pm').textContent='이미지 파일만 넣을 수 있어요.';
+ const img=new Image,url=URL.createObjectURL(f);
+ img.onerror=()=>{URL.revokeObjectURL(url);$('pm').textContent='이 이미지는 열 수 없어요. 다른 파일로 해 보세요.'};
+ img.onload=()=>{URL.revokeObjectURL(url);if(!$('crop')||!$('dlg').open)return;
+  $('crop').hidden=false;$('crop').innerHTML='<b>캐릭터가 칸에 차게 맞춰 주세요</b><canvas id="cv" width="480" height="480" tabindex="0" aria-label="사진 위치. 끌거나 방향키로 옮겨요"></canvas><label for="cz">확대</label><input type="range" id="cz" min="1" max="8" step="0.05" value="1"><button class="btn" data-a="ps">이 사진 쓰기</button>';
+  cr={i,img,x:img.width/2,y:img.height/2,z:1};const c=$('cv');let p=null;
+  c.onpointerdown=e=>{p=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)};
+  c.onpointermove=e=>{if(!p)return;const k=side()/c.clientWidth;cr.x-=(e.clientX-p[0])*k;cr.y-=(e.clientY-p[1])*k;p=[e.clientX,e.clientY];paint()};
+  c.onpointerup=c.onpointercancel=()=>p=null;
+  c.onkeydown=e=>{const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(d){e.preventDefault();cr.x+=d[0]*side()/20;cr.y+=d[1]*side()/20;paint()}};
+  $('cz').oninput=e=>{cr.z=+e.target.value;paint()};paint();$('crop').scrollIntoView({block:'nearest'})};
+ img.src=url}
+const side=()=>Math.min(cr.img.width,cr.img.height)/cr.z;
+function paint(c=$('cv')){const s=side(),g=c.getContext('2d'),W=cr.img.width,H=cr.img.height;cr.x=Math.min(W-s/2,Math.max(s/2,cr.x));cr.y=Math.min(H-s/2,Math.max(s/2,cr.y));g.fillStyle='#fff';g.fillRect(0,0,c.width,c.width);g.imageSmoothingQuality='high';g.drawImage(cr.img,cr.x-s/2,cr.y-s/2,s,s,0,0,c.width,c.width)}
+function draw(){
+ for(const v of ['tier','combo','deck','code'])$('s-'+v).hidden=v!=S.v;
+ for(const a of document.querySelectorAll('nav a'))a.hash=='#'+S.v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+ S.v=='tier'?tier():S.v=='combo'?combo():S.v=='deck'?deck():code();
+}
+const route=()=>{const h=location.hash.slice(1);const v=['tier','combo','deck','code'].includes(h)?h:'tier';if(v!=S.v){S.v=v;S.n=60;if(scrollY>$('s-tier').parentNode.offsetTop)scrollTo(0,$('s-tier').parentNode.offsetTop-50)}draw()};
+function cats(){
+ const K='stroke="#15171a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"';
+ const face=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-30-14L-27-42L-10-29Q0-32 10-29L27-42L30-14Q36 22 0 24Q-36 22-30-14Z" fill="#fff" ${K}/><circle cx="-11" cy="-7" r="3.6"/><circle cx="11" cy="-7" r="3.6"/><path d="M-8 6Q-4 11 0 6Q4 11 8 6" fill="none" ${K.replace('5"','3.5"')}/></g>`;
+ const leg=(x,y)=>`<path d="M${x-13} ${y-20}V${y}M${x+13} ${y-20}V${y}" ${K}/>`;
+ const one=x=>`<g class="cat">${leg(x,172)}${face(x,135,1)}</g>`;
+ const wall=x=>`<g class="cat">${leg(x,172)}<rect x="${x-29}" y="48" width="58" height="108" rx="12" fill="#fff" ${K}/>${face(x,74,.86)}</g>`;
+ const axe=x=>`<g class="cat"><path d="M${x+38} 172L${x+52} 82" ${K}/><path d="M${x+40} 88Q${x+58} 58 ${x+84} 78Q${x+70} 100 ${x+50} 104Z" fill="#dfe5ea" ${K}/>${leg(x,172)}${face(x,135,1)}</g>`;
+ const cow=x=>`<g class="cat"><path d="M${x-62} 172V140M${x-38} 172V140M${x+8} 172V140M${x+30} 172V140" ${K}/><rect x="${x-74}" y="100" width="118" height="50" rx="24" fill="#fff" ${K}/><path d="M${x-52} 104q14 22 30 2zM${x-22} 146q12-18 26 0z"/>${face(x+48,104,.86)}</g>`;
+ $('art').innerHTML=`<path d="M0 120Q150 60 320 112T660 96T980 108T1200 84V200H0Z" fill="var(--far)"/><rect y="168" width="1200" height="32" fill="var(--ground)"/><path d="M0 168H1200" ${K}/>
+<g ${K}><path d="M1040 168V54H1150V168Z" fill="#e8564f"/><path d="M1026 58L1095 6L1164 58Z" fill="#f7cf4d"/><path d="M1076 168V128Q1095 108 1114 128V168Z" fill="#15171a"/><rect x="1064" y="74" width="18" height="22" fill="#fff"/><rect x="1108" y="74" width="18" height="22" fill="#fff"/></g>
+${one(130)}${wall(230)}${axe(330)}${cow(520)}${one(660)}${wall(752)}${axe(850)}`;
+}
+const bind=(id,k,f)=>$(id).addEventListener('input',e=>{S[k]=e.target.value;S.n=60;f()});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b){if(e.target==$('dlg'))$('dlg').close();return}
+ const a=b.dataset.a;if(!b.isConnected)return;
+ if(b.dataset.i)return open_(+b.dataset.i);
+ if(a=='x')return $('dlg').close();
+ if(a=='own'){const i=+b.dataset.o;own.has(i)?own.delete(i):own.add(i);try{localStorage.setItem('nyanko-own',JSON.stringify([...own]))}catch{}b.setAttribute('aria-pressed',own.has(i));b.textContent=own.has(i)?'✓ 보유 중':'보유 중으로 표시';return draw()}
+ if(a=='ps'&&cr){const c=document.createElement('canvas'),i=cr.i;c.width=c.height=160;paint(c);const v=c.toDataURL('image/jpeg',.85);cr=null;try{localStorage.setItem(PK+i,v)}catch{return $('pm').textContent='저장 공간이 부족해서 사진을 저장하지 못했어요.'}pics[i]=v;open_(i);return draw()}
+ if(a=='pd'){const i=+b.dataset.o;delete pics[i];try{localStorage.removeItem(PK+i)}catch{}open_(i);return draw()}
+ if(a=='jp'){S.src='jp';return draw()}
+ if(a=='rs'){Object.assign(S,{q:'',ser:'',tr:[],mine:0});sync();return draw()}
+ if(a=='cr'){Object.assign(S,{cq:'',ce:'',cl:'',cn:'',cu:0,cm:0});sync();return draw()}
+ if(a=='more'){S.n+=120;return draw()}
+ if(a=='cp')return copy(b);
+ if(a=='kx'){S.kq=S.kr='';sync();return draw()}
+ if(a=='kd'){S.kq=S.q;S.kr='';sync();location.hash='code';return}
+ if(b.parentNode.id=='rar'){S.r=b.dataset.v;return tier()}
+ if(b.parentNode.id=='tr'){const v=b.dataset.v,x=$('tr').scrollLeft;S.tr=S.tr.includes(v)?S.tr.filter(t=>t!=v):[...S.tr,v];tier();$('tr').scrollLeft=x;return}
+ for(const [id,k] of [['mine','mine'],['cu','cu'],['cm','cm']])if(b.id==id){S[k]=S[k]?0:1;S.n=60;return draw()}
+});
+function sync(){
+ const ss=[...new Set(U.filter(u=>u.r>3).map(u=>u.s))].filter(Boolean),o=['울트라 고양이 축제','하이퍼 고양이 축제'];
+ ss.sort((a,b)=>(o.indexOf(b)-o.indexOf(a))||0);const last=['콜라보','계절 한정','기타'],l=[...o,...ss.filter(x=>!o.includes(x)&&!last.includes(x)),...last];
+ $('ser').innerHTML=opt([['','모든 시리즈'],...l.map(x=>[x,x])],S.ser);
+ const cnt=k=>C.filter(c=>c.e==k).length;
+ $('ce').innerHTML=opt([['','모든 효과'],...EF.map((x,i)=>[String(i),`${x} (${cnt(i)})`])],S.ce);
+ $('cl').innerHTML=opt([['','크기 전체'],...SZ.map((x,i)=>[String(i),'효과 '+x])],S.cl);
+ $('cn').innerHTML=opt([['','칸 수 전체'],['1','1칸'],['2','2칸'],['3','3칸'],['4','4칸 이상']],S.cn);
+ $('kr').innerHTML=opt([['','모든 등급'],...[0,1,2,3,4,5].map(r=>[String(r),RN[r]])],S.kr);
+ $('q').value=S.q;$('cq').value=S.cq;$('kq').value=S.kq;
+}
+bind('q','q',tier);bind('ser','ser',tier);bind('cq','cq',combo);bind('ce','ce',combo);bind('cl','cl',combo);bind('cn','cn',combo);bind('kq','kq',code);bind('kr','kr',code);
+document.addEventListener('change',e=>{if(e.target.id=='pf')crop(+e.target.dataset.o,e.target.files[0])});
+document.addEventListener('paste',e=>{const f=[...e.clipboardData.files][0];if(f&&$('dlg').open&&$('pf')){e.preventDefault();crop(+$('pf').dataset.o,f)}});
+addEventListener('hashchange',route);
+cats();
+const start=async d=>{
+ if(d?.S)Object.assign(S,d.S);
+ $('board').innerHTML='<div class="empty">캐릭터 불러오는 중…</div>';
+ try{const [a,b,n]=await Promise.all(['units.json','combos.json','codes.json'].map(async f=>{const r=await fetch(f);if(!r.ok)throw r.status;return r.json()}));
+  U=a;C=b;N=n;for(const u of U)M[u.i]=u;
+  for(const [i,r,[x,...f]] of N)M[i]??={i,n:x,f,r,s:'',k:null,nk:'',j:'',t:[],tt:[],ab:[],tb:[]};
+ }catch{$('board').innerHTML='<div class="empty">자료를 불러오지 못했어요. 페이지를 새로고침해 주세요.</div>';return}
+ $('lead').textContent=`울슈레·레전드 ${U.filter(u=>u.r>3&&(u.k||u.j)).length}종을 한국·일본 평가로 비교하고, 냥콤보 ${C.length}개를 바로 찾아보세요.`;
+ sync();S.v='';route();
+};
+const H=self.claude?.hot;H?.snapshot?.(()=>({S}));
+H?.ready?H.ready(start):start(H?.data);
+}
+</script>
+</body>
+</html>
